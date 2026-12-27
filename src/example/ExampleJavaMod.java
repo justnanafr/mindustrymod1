@@ -31,7 +31,8 @@ public class ExampleJavaMod extends Mod{
     public void loadContent(){
         Log.info("Loading some example content.");
 
-        ((Drill)Blocks.mechanicalDrill).drillTime = 30f;
+        ModBlocks.load();
+
     }
 
 }
