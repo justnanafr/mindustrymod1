@@ -1,6 +1,4 @@
-name: mechanical-drill
-
-description: An improved mechanical drill.
+name: Mechanical Drill Tweaks
 
 block.mechanical-drill.health: 300
 block.mechanical-drill.drillTime: 100000000000000
