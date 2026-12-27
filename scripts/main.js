@@ -1,1 +1,0 @@
-Blocks.mechanicalDrill.drillTime = 30;
