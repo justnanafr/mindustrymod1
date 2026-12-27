@@ -2,6 +2,5 @@ name: mechanical-drill
 
 description: An improved mechanical drill.
 
-tier: 2
-drillTime: 100000000000
-health: 150
+block.mechanical-drill.health: 300
+block.mechanical-drill.drillTime: 100000000000000
