@@ -1,8 +1,8 @@
 {
 	"type": "material",
-	"name": "Silver",
-	"description": "A rare resource.",
+	"name": "SilverCoffee",
+	"description": "A rare resource that unlocks the 25th hour.",
 	"hardness": 2,
-	"cost": 2.0,
+	"cost": 4.0,
 	"color": "ffffff"
 }
