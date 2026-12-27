@@ -3,5 +3,5 @@ name: mechanical-drill
 description: An improved mechanical drill.
 
 tier: 2
-drillTime: 100
+drillTime: 2000
 health: 150
